@@ -1,0 +1,62 @@
+[
+  {
+    "name": "conversation_history",
+    "label": "Conversation history",
+    "help": "",
+    "type": "text"
+  },
+  {
+    "name": "last_question",
+    "label": "Last question",
+    "help": "",
+    "type": "text"
+  },
+  {
+    "name": "last_answer",
+    "label": "Last answer",
+    "help": "",
+    "type": "text"
+  },
+  {
+    "name": "country",
+    "label": "Country",
+    "help": "",
+    "type": "text"
+  },
+  {
+    "name": "study_level",
+    "label": "Study level",
+    "help": "",
+    "type": "text"
+  },
+  {
+    "name": "last_updated",
+    "label": "Last updated",
+    "help": "",
+    "type": "text"
+  },
+  {
+    "name": "human_handover",
+    "label": null,
+    "help": "",
+    "type": "boolean",
+    "default": false,
+    "required": false
+  },
+  {
+    "name": "handover_time",
+    "label": null,
+    "help": "",
+    "type": "date",
+    "required": false
+  },
+  {
+    "name": "handover_reason",
+    "label": null,
+    "help": "",
+    "type": "text",
+    "default": null,
+    "required": false,
+    "multiline": false
+  }
+]
