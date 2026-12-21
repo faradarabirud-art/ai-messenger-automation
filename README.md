@@ -39,7 +39,38 @@ flowchart TD
   I --> J[Log request in Sheets]
   J --> K[Notify staff via Gmail]
 ```
+## Live Demonstration
 
+### Context-Aware AI Conversation
+
+The assistant understands informal Banglish enquiries and
+responds naturally in Bengali while maintaining conversation
+context across multiple messages.
+
+![AI Conversation Memory Demonstration](conversation-memory.png)
+
+### Capabilities Demonstrated
+
+| User Input | AI Capability |
+|---|---|
+| Canada te IELTS a koto lage | Natural language understanding |
+| Masters | Conversational memory |
+| Business | Context-aware follow-up |
+| Bengali responses | Multilingual communication |
+
+The assistant retains the student's previous enquiries,
+allowing short follow-up messages without requiring
+the user to repeat the country, study level or original question.
+
+### Business Value
+
+- Automates repetitive student enquiries
+- Supports Bengali-speaking customers
+- Reduces the need for repeated questions
+- Enables personalized follow-up conversations
+- Supports human counsellor escalation
+
+---
 ## Example exchange
 
 **Student** — Canada te IELTS koto lage?
