@@ -3,7 +3,27 @@
 A Bengali study enquiry assistant for Praxis Uposhahar, Sylhet. Built by Farad Ismoth Arabi in Make.com.
 
 A student types “Canada te IELTS koto lage?” and follows up with just “masters” and “business”. The assistant uses recent messages to understand what those short replies mean. This was demonstrated in a Messenger conversation. The examples below are illustrative and contain no customer records.
+## Automation Workflow
 
+![AI Messenger Automation Workflow](automation-workflow.webp.png)
+
+The complete automation workflow built using Make.com,
+integrating AI-powered responses, conversation memory,
+knowledge retrieval and intelligent human handover.
+
+### Core Integrations
+
+| Technology | Purpose |
+|---|---|
+| Facebook Messenger | Customer interaction |
+| Make.com | Workflow orchestration |
+| Make AI Toolkit | AI-powered responses |
+| Google Sheets | Centralized knowledge base |
+| Data Store | Conversation memory |
+| Meta Graph API | Message delivery |
+| Gmail | Staff notifications |
+
+---
 ## How it works
 
 ```mermaid
