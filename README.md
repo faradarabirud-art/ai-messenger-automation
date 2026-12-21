@@ -1,3 +1,6 @@
+![Praxis Messenger Assistant](project-banner.png.png)
+
+---
 # Praxis Messenger Assistant
 
 A Bengali study enquiry assistant for Praxis Uposhahar, Sylhet. Built by Farad Ismoth Arabi in Make.com.
